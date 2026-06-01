@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Product — Pure Thug Admin</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+  <aside class="admin-sidebar">
+    <div class="sidebar-logo">PT</div>
+    <div class="sidebar-label">Navigation</div>
+    <nav class="sidebar-nav">
+      <a href="dashboard.html" class="sidebar-link">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        Dashboard
+      </a>
+      <a href="add-product.html" class="sidebar-link active">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4v16m8-8H4"/></svg>
+        Add Product
+      </a>
+      <a href="manage-products.html" class="sidebar-link">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10"/></svg>
+        Products
+      </a>
+      <a href="../shop.html" class="sidebar-link" target="_blank">
+        <svg width="16" height="16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+        View Store
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <button class="btn btn-danger" id="logoutBtn" style="width:100%;">Logout</button>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-header">
+      <div>
+        <h1 class="admin-title">ADD PRODUCT</h1>
+        <p class="admin-title-sub">Upload a new item to the store</p>
+      </div>
+      <a href="manage-products.html" class="btn">← All Products</a>
+    </div>
+
+    <div style="max-width:760px;">
+      <div class="add-product-grid">
+        <div class="form-field">
+          <label for="name">Product Name *</label>
+          <input type="text" id="name" placeholder="e.g. Oversized Hoodie" required>
+        </div>
+        <div class="form-field">
+          <label for="price">Price (₦) *</label>
+          <input type="number" id="price" placeholder="e.g. 35000" min="0" required>
+        </div>
+        <div class="form-field">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="">Select category</option>
+            <option value="hoodies">Hoodies</option>
+            <option value="tees">Tees</option>
+            <option value="joggers">Joggers</option>
+            <option value="accessories">Accessories</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="sizes">Sizes (comma-separated)</label>
+          <input type="text" id="sizes" placeholder="S, M, L, XL, XXL">
+        </div>
+        <div class="form-field">
+          <label for="stock">Stock Quantity</label>
+          <input type="number" id="stock" placeholder="e.g. 50" min="0">
+        </div>
+        <div class="form-field">
+          <label for="image_url">Image URL</label>
+          <input type="url" id="image_url" placeholder="https://...">
+        </div>
+        <div class="form-field full">
+          <label for="description">Description</label>
+          <textarea id="description" rows="4" placeholder="Describe the product…"></textarea>
+        </div>
+      </div>
+
+      <!-- Image preview -->
+      <div id="imgPreviewWrap" style="display:none;margin-bottom:24px;">
+        <p style="font-family:var(--font-mono);font-size:0.6rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(240,236,228,0.35);margin-bottom:8px;">Preview</p>
+        <img id="imgPreview" style="max-width:200px;max-height:200px;object-fit:cover;border:1px solid var(--border);" alt="Preview">
+      </div>
+
+      <button class="btn btn-accent" id="submitBtn" style="padding:16px 40px;">Upload Product</button>
+      <p class="error-msg" id="errorMsg"></p>
+      <p class="success-msg" id="successMsg"></p>
+    </div>
+  </main>
+</div>
+
+<script src="../js/utils.js"></script>
+<script src="../js/add-product.js"></script>
+</body>
+</html>

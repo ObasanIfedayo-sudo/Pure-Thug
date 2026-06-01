@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Pure Thug</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="index.html">PURE THUG</a>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="shop.html?category=hoodies">Hoodies</a>
+    <a href="shop.html?category=tees">Tees</a>
+    <a href="shop.html" class="nav-cta">Shop Now</a>
+  </nav>
+</header>
+
+<div class="page-header">
+  <h1>THE COLLECTION</h1>
+  <p class="count" id="productCount">Loading products...</p>
+</div>
+
+<div class="filter-bar">
+  <span class="filter-bar-label">Filter</span>
+  <button class="filter-btn active" data-cat="">All</button>
+  <button class="filter-btn" data-cat="hoodies">Hoodies</button>
+  <button class="filter-btn" data-cat="tees">Tees</button>
+  <button class="filter-btn" data-cat="joggers">Joggers</button>
+  <button class="filter-btn" data-cat="accessories">Accessories</button>
+</div>
+
+<div style="padding:2px 0;">
+  <div class="products-grid" id="products">
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+    <div class="skeleton skeleton-card"></div>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

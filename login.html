@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login — Pure Thug</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="login-page">
+  <div class="login-left">
+    <div class="login-left-bg">PT</div>
+    <h2 class="login-left-title">PURE<br>THUG<br>ADMIN</h2>
+    <p class="login-left-sub">Manage your collection</p>
+  </div>
+
+  <div class="login-right">
+    <h2>Sign In</h2>
+    <p class="sub">Admin access only</p>
+
+    <div class="form-field">
+      <label for="username">Username</label>
+      <input type="text" id="username" autocomplete="username" placeholder="Enter username" required>
+    </div>
+
+    <div class="form-field">
+      <label for="password">Password</label>
+      <input type="password" id="password" autocomplete="current-password" placeholder="Enter password" required>
+    </div>
+
+    <button class="btn btn-accent" id="loginBtn" style="width:100%;margin-top:8px;padding:16px;">
+      Sign In
+    </button>
+
+    <p class="error-msg" id="errorMsg"></p>
+  </div>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/login.js"></script>
+</body>
+</html>
